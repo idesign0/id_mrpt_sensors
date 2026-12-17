@@ -7,7 +7,7 @@
 
   <maintainer email="jlblanco@ual.es">Jose-Luis Blanco-Claraco</maintainer>
 
-  <license>BSD</license>
+  <license>BSD-3-Clause</license>
 
   <!-- COMMON DEPS -->
   <build_depend>ros_environment</build_depend>
