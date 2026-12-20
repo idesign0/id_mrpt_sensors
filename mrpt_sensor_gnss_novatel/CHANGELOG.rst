@@ -2,8 +2,8 @@
 Changelog for package mrpt_sensor_gnss_novatel
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.5.1 (2026-12-20)
+------------------
 * Optional initial INS azimuth from the course of a straight RTK-fixed drive (for vehicles slower than the SPAN kinematic alignment velocity), with progress in /diagnostics (`#29 <https://github.com/mrpt-ros-pkg/mrpt_sensors/issues/29>`_, `#30 <https://github.com/mrpt-ros-pkg/mrpt_sensors/issues/30>`_)
 * Log raw IMU samples (RAWIMUSB) and INS covariances (INSCOVSB) for post-processing (`#29 <https://github.com/mrpt-ros-pkg/mrpt_sensors/issues/29>`_)
 * Contributors: Jose Luis Blanco-Claraco

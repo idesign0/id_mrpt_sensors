@@ -2,8 +2,8 @@
 Changelog for package mrpt_sensorlib
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+0.5.1 (2026-12-20)
+------------------
 * Publish diagnostics at the updater period instead of once per observation (`#29 <https://github.com/mrpt-ros-pkg/mrpt_sensors/issues/29>`_)
 * Use an executor instead of the free rclcpp::spin_some(), removed in Rolling (`#32 <https://github.com/mrpt-ros-pkg/mrpt_sensors/issues/32>`_)
 * Include the tf2_ros .hpp headers (`#33 <https://github.com/mrpt-ros-pkg/mrpt_sensors/issues/33>`_)
